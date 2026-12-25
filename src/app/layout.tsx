@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Viraj Kadwe", url: "https://github.com/zaros67tg" }],
   creator: "Viraj Kadwe",
   verification: {
-    google: "<meta name="google-site-verification" content="yc9RRHTCbBl6qpmFcXPnEX3zAPzMwxVtUuHnDMcDXfc" />",
+    google: "<meta name="google-site-verification" content="yc9RRHTCbB16qpmFcXPnEX3zAPzMwxVtUuHnDMcDXfc" />",
   },
   openGraph: {
     title: "Independent Press of Republic (IPR) — Open Research Network",
